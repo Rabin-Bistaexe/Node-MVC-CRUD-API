@@ -1,0 +1,19 @@
+{
+  "name": "mvc_node",
+  "version": "1.0.0",
+  "description": "A small Program to explain the MVC Structure",
+  "license": "ISC",
+  "author": "Rabin Bista",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
